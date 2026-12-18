@@ -1,0 +1,50 @@
+Auf diesem Chip verbergen sich zwei Probleme.|Este chip esconde dos problemas.|Cette puce cache deux problèmes.|このチップには二つの問題が潜んでいます。|이 칩에 두 가지 문제가 숨어 있습니다.
+Eines liegt im Metall, das andere im Zwischenraum.|Uno está en el metal y el otro en un hueco.|L'un est dans le métal, l'autre dans un espace vide.|一つは金属、もう一つはその隙間です。|하나는 금속에, 다른 하나는 빈틈에 있습니다.
+Wo würden Sie mit der Lupe anfangen?|¿Por dónde empezarías con la lupa?|Où commenceriez-vous avec la loupe ?|虫眼鏡でどこから調べますか。|돋보기로 어디부터 살펴볼까요?
+Unser Bericht muss sich überprüfen lassen.|Otro ingeniero debe poder reproducir el informe.|Un autre ingénieur doit pouvoir vérifier notre rapport.|他の技術者も再現できる報告にします。|다른 엔지니어도 재현할 수 있는 보고서를 만듭니다.
+Betrachten wir die Schichten einzeln.|Veamos una capa a la vez.|Examinons une couche à la fois.|一層ずつ見ていきましょう。|한 층씩 살펴봅시다.
+Auf M1 liegen die Rechtecke A, B und D.|En M1 están los rectángulos A, B y D.|M1 porte les rectangles A, B et D.|M1には矩形A、B、Dがあります。|M1에 직사각형 A, B, D가 있습니다.
+Für die Breite zählt die kürzere Seite.|Para el ancho se mide el lado más corto.|Pour la largeur, mesurez le côté le plus court.|線幅は矩形の短い辺で測ります。|선폭은 사각형의 짧은 변으로 잽니다.
+Unabhängig von der Richtung muss sie mindestens drei betragen.|Debe medir al menos tres en cualquier orientación.|Il doit mesurer au moins trois, quelle que soit l'orientation.|向きによらず3マス以上必要です。|방향에 관계없이 세 칸 이상이어야 합니다.
+B ist vier breit und genau drei hoch.|B mide cuatro por tres.|B fait quatre de large et trois de haut.|Bは幅4、高さはちょうど3です。|B의 너비는 4, 높이는 정확히 3입니다.
+Gleichheit ist zulässig. B bekommt keine Markierung.|La igualdad es válida. No marques B.|L'égalité est admise. Ne marquez pas B.|下限と同じなのでBは合格です。|하한과 같으면 통과합니다. B는 표시하지 않습니다.
+Bewegen Sie die Lupe und beobachten Sie die Skala.|Mueve la lupa y observa la escala.|Déplacez la loupe et observez la jauge.|レンズを動かし、目盛りを見ます。|돋보기를 움직여 눈금을 살펴보세요.
+Auch eine lange Bahn kann zu dünn sein.|Una pista larga puede ser demasiado fina.|Une longue piste peut être trop fine.|長い配線でも細すぎることがあります。|긴 배선도 너무 가늘 수 있습니다.
+Finden Sie die Form mit einer Seite unter drei.|Busca el rectángulo cuyo lado menor mide menos de tres.|Trouvez le rectangle dont le petit côté mesure moins de trois.|短辺が3未満の矩形を探します。|짧은 변이 3보다 작은 사각형을 찾으세요.
+Zentrieren Sie die Lupe auf dem Metall und lassen Sie los.|Centra la lupa sobre el metal y suéltala.|Centrez la loupe sur le métal et relâchez.|金属に中心を合わせて離します。|금속 위에 중심을 맞추고 놓으세요.
+Welcher Messwert gehört neben den Grenzwert?|¿Qué valor medido acompaña al mínimo?|Quelle mesure faut-il inscrire avec la limite ?|規定値と一緒にどの実測値を記しますか。|최솟값 옆에 적을 측정값은 얼마인가요?
+D misst nur eins. Der erste Verstoß ist klar.|D mide solo uno. Ya tenemos la primera infracción.|D mesure un seul cran. Voici la première infraction.|Dの幅は1。最初の違反です。|D의 너비는 1입니다. 첫 위반을 찾았습니다.
+Nun brauchen wir zwei gegenüberliegende Formen derselben Schicht.|Buscamos dos formas enfrentadas en la misma capa.|Il faut deux formes face à face sur la même couche.|次は同じ層で向かい合う二つの図形です。|같은 층에서 마주 보는 두 도형을 찾습니다.
+Ein horizontaler Strahl verbindet die senkrechten Kanten.|Imagina un rayo horizontal entre bordes verticales.|Imaginez un rayon horizontal entre les bords verticaux.|垂直な辺の間に水平な光線を想像します。|세로 모서리 사이에 수평선을 그려 보세요.
+Ohne Überlappung in Y wird das Paar übersprungen.|Sin solapamiento vertical se omite el par.|Sans recouvrement vertical, cette paire est ignorée.|Y方向に重なりがなければ対象外です。|세로 투영이 겹치지 않으면 이 쌍은 제외합니다.
+Messen Sie nur den waagerechten Abstand von Kante zu Kante.|Mide solo el hueco horizontal entre bordes.|Mesurez uniquement l'espace horizontal entre les bords.|辺と辺の水平な空きだけを測ります。|모서리 사이의 수평 빈틈만 잽니다.
+Der Mindestabstand beträgt zwei.|El espacio mínimo es de dos unidades.|L'écart minimal est de deux unités.|必要な間隔は最低2マスです。|최소 간격은 두 칸입니다.
+Vergleichen Sie den Spalt neben A mit dem Kanal rechts von B.|Compara el hueco junto a A con el canal a la derecha de B.|Comparez le vide près de A au canal à droite de B.|Aの横とBの右側の隙間を比べます。|A 옆 빈틈과 B 오른쪽 통로를 비교합니다.
+Zielen Sie auf die zu enge Lücke.|Centra la lupa en el hueco que incumple la regla.|Centrez la loupe sur l'écart trop petit.|間隔が足りない場所に中心を合わせます。|규칙을 위반한 틈에 중심을 맞추세요.
+Lassen Sie dort los, wo sich die Kanten gegenüberliegen.|Suelta donde los bordes están enfrentados.|Relâchez là où les bords se font face.|辺が向かい合う範囲で離します。|두 변이 마주 보는 곳에서 놓으세요.
+Wir brauchen die Namen beider Nachbarn.|Necesitamos los nombres de ambos vecinos.|Il faut identifier les deux voisins.|両側の図形名を記録します。|양쪽 도형의 이름이 모두 필요합니다.
+Ich mache aus beiden Messungen teilbare Markierungen.|Convertiré las dos medidas en marcadores.|Je transforme ces deux mesures en marqueurs.|二つの測定結果を共有できるマーカーに変えます。|두 측정 결과를 공유할 마커로 바꿉니다.
+Der erste Marker betrifft die Breite von D auf M1.|El primer marcador indica el ancho de D en M1.|Le premier marque la largeur de D sur M1.|最初はM1のDの線幅マーカーです。|첫 마커는 M1의 D 선폭입니다.
+Wir notieren Form, Schicht, Messwert eins und Grenze drei.|Anota forma, capa, medida uno y límite tres.|Notez la forme, la couche, la mesure un et la limite trois.|図形、層、実測1、下限3を記録します。|도형, 층, 측정값 1, 하한 3을 적습니다.
+Zwischen A und B liegt eins statt der geforderten zwei.|Entre A y B hay uno y se requieren dos.|Entre A et B, on mesure un pour un minimum de deux.|AとBの間は1で、必要な2に届きません。|A와 B 사이는 1로 하한 2보다 작습니다.
+Der Marker zeigt den Ort. Die Geometrie bleibt erhalten.|El marcador localiza el fallo y conserva la geometría.|Le marqueur indique le lieu sans modifier la géométrie.|場所を示しても元の形状は変わりません。|마커는 위치만 표시하며 도형은 그대로입니다.
+Holen wir die obere Schicht und das Via zurück.|Recuperemos el metal superior y la vía.|Réaffichons le métal supérieur et le via.|上層の金属とビアを再表示します。|위쪽 금속과 비아를 다시 표시합니다.
+C ist breit genug. Das Via misst genau zwei.|C supera el mínimo y la vía mide dos.|C dépasse le minimum et le via mesure deux.|Cは下限を超え、ビアの幅は2です。|C는 충분히 넓고 비아는 정확히 두 칸입니다.
+Die eigene Grenze des Vias ist zwei. Es besteht.|La vía cumple su propio mínimo de dos.|Le via respecte sa propre limite de deux.|ビアの下限は2なので合格です。|비아의 하한도 2이므로 통과합니다.
+Wir sammeln Breiten und horizontale Abstände auf M1 und M2.|Unimos anchos y separaciones horizontales de M1 y M2.|On regroupe les largeurs et les écarts horizontaux de M1 et M2.|各層の線幅とM1・M2の水平間隔を集めます。|각 층의 선폭과 M1, M2의 수평 간격을 모읍니다.
+Die Überdeckung des Vias ist eine eigene Prüfung.|El recubrimiento de la vía se comprueba aparte.|L'enclosure du via se vérifie séparément.|ビアの囲い込みは別の検査です。|비아를 감싸는 규칙은 별도로 검사합니다.
+Zwei Einträge beschreiben dieselbe schmale Bahn.|Dos entradas describen la misma pista estrecha.|Deux entrées décrivent la même piste étroite.|同じ細い配線が二度記録されています。|같은 좁은 배선이 두 번 기록됐습니다.
+Zwei überlappende Fenster könnten D erkannt haben.|Dos ventanas superpuestas pudieron detectar D.|Deux fenêtres superposées ont pu détecter D.|検査窓が重なり、Dを二度検出したかもしれません。|겹치는 검사 창 두 개가 D를 발견했을 수 있습니다.
+Vergleichen Sie Regel, Schicht und Kennungen.|Compara regla, capa e identificadores.|Comparez la règle, la couche et les identifiants.|規則、層、図形番号を照合します。|규칙, 층, 도형 번호를 비교합니다.
+Löschen Sie eine Kopie. Behalten Sie den Abstandseintrag.|Borra una copia y conserva la entrada de separación.|Retirez un doublon en gardant l'écart.|重複を一件消し、間隔の記録は残します。|중복 한 건을 삭제하고 간격 기록은 남기세요.
+Pro Verstoß bleibt genau ein Eintrag.|Debe quedar una entrada por infracción.|Gardez une entrée par infraction.|違反ごとに一件だけ残します。|각 위반에 기록 하나만 남깁니다.
+Was, wenn ein Breitenfehler bei B den Abstandsmarker ersetzt?|¿Y si un aviso de ancho en B sustituye al de separación?|Et si une alerte de largeur sur B remplaçait l'écart ?|間隔の代わりにBの線幅を報告したらどうでしょう。|간격 대신 B의 선폭을 표시하면 어떨까요?
+Weiterhin zwei, aber ein Fehlalarm und ein fehlender Treffer.|Siguen siendo dos, con una falsa alarma y una omisión.|Toujours deux, avec une fausse alerte et un oubli.|合計は2でも、誤検出と見落としがあります。|합계는 2지만 오탐과 누락이 있습니다.
+Messen wir die Rechtecke unabhängig erneut.|Vuelve a medir los rectángulos de forma independiente.|Remesurez les rectangles indépendamment du rapport.|元の矩形を独立に測り直します。|원래 사각형을 독립적으로 다시 측정합니다.
+Vergleichen Sie Einträge, Werte und Grenzwerte.|Compara registros, mediciones y límites.|Comparez les entrées, mesures et limites.|記録、実測値、下限を照合します。|기록, 측정값, 하한을 대조합니다.
+So finden wir falsche Werte am richtigen Ort.|Así detectamos un dato erróneo en el lugar correcto.|On repère aussi une valeur fausse au bon endroit.|場所が合っていても数値の誤りを検出できます。|위치가 맞아도 잘못된 값은 찾을 수 있습니다.
+Das Ergebnis ist Breite D und Abstand A–B.|El informe contiene ancho D y separación A–B.|Bilan, largeur D et écart A–B.|最終結果はDの線幅とA・B間の間隔です。|최종 결과는 D의 선폭과 A, B 사이 간격입니다.
+Beide Werte sind eins, die Regeln unterscheiden sich.|Ambas medidas son uno y corresponden a reglas distintas.|Les deux mesures valent un pour des règles distinctes.|どちらも1ですが、規則と対象は異なります。|둘 다 1이지만 규칙과 도형이 다릅니다.
+Der Bericht besteht, weil beide Fehler erfasst sind.|El informe pasa al identificar ambos defectos pendientes.|Le rapport est conforme car les deux défauts y figurent.|二つの違反を正しく報告できたので合格です。|남은 두 위반을 정확히 적어 보고서가 통과합니다.
+Es warten ein neues Layout und ein unzuverlässiges Protokoll.|Te esperan otro diseño y un cuaderno poco fiable.|Un nouveau circuit et un carnet peu fiable vous attendent.|次は新しい版図と怪しい記録簿です。|다음은 새 레이아웃과 미심쩍은 기록장입니다.
+Prüfen Sie die Schichten, korrigieren Sie das Protokoll und testen Sie es.|Revisa las capas, corrige el registro y verifícalo.|Inspectez les couches, corrigez le journal et vérifiez-le.|各層を調べ、記録を修正して独立検査を実行します。|층별로 검사하고 기록을 고친 뒤 독립 검증을 실행하세요.

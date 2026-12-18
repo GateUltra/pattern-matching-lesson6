@@ -1,0 +1,60 @@
+#0|A defect under glass|镜头下的疑点
+Somewhere on this little chip, two details are going to cause trouble in our inspection.|这小小一块芯片里，藏着两个会在今天的检查中出问题的细节。
+One is a strip of metal, and the other is a perfectly innocent looking patch of air.|一处藏在金属条本身，另一处却藏在两块金属之间看起来不起眼的空隙里。
+If I gave you my magnifying glass, where would you start looking?|如果我把这面放大镜交给你，你会选择从哪儿开始寻找线索呢？
+Our job is to turn what we see into a report another engineer can reproduce.|今天的任务是把眼睛看到的线索写成一份报告，让另一位工程师也能复查。
+Let's begin by stripping the picture down to one layer at a time.|先把画面里的图形按层分开，每次聚焦在同一个金属层上。
+#0|Choose the right ruler|先选对标尺
+On the first metal layer we have three rectangles, labelled A, B and D.|在第一金属层上，我们看到了三个矩形，编号分别是 A、B 和 D。
+A width check asks about one rectangle, so measure the shorter of its two sides.|线宽检查每次只看一个矩形，要比较的是它两条相邻边中较短的那一条。
+Here that side must measure at least three grid units, whichever way the metal runs.|在这个例子里，无论金属朝哪个方向延伸，短边都必须至少有三格。
+Take B as a control, with four units across and exactly three from bottom to top.|拿模块 B 做个对照，水平方向宽四格，从下往上量正好是三格。
+Equality passes the test, so keep your pencil off that one.|刚好等于下限，也算通过检查，因此这里不用做任何违规标记。
+#0|Find the narrow strip|找出过窄的金属
+Move the lens across the first layer and use the little gauge inside the glass.|现在把镜头移过第一金属层，留意镜片里面的小标尺和旁边的测量值。
+A long run can still be dangerously thin when you look across it.|有些金属看上去延伸得很远，可一旦横过来量，就会发现它其实很窄。
+Follow the edges and find the one shape whose shorter side is below three.|沿着每个图形的边缘检查，找到唯一一个短边不足三格的矩形。
+Centre the lens on the metal itself and release it to record the measurement.|把放大镜的中心对准金属本身，松开手，让仪器把这次测量记录下来。
+What number belongs in the report alongside the required minimum?|除了规则要求的最小值以外，你觉得报告里还应该写下哪个实测数值？
+#0|Measure the empty space|测量空隙
+D measures just one across, so we can already describe our first violation precisely.|模块 D 的短边只有一格，这样我们就能准确描述第一处违规了。
+For our second check we need two shapes on the same layer, facing one another.|第二项检查需要两个图形，它们必须位于同一层，并且有两条边彼此相对。
+Imagine a horizontal ray travelling from one vertical edge towards the other.|想象一条水平的射线，从其中一个图形的竖直边射向另一个图形。
+If their vertical spans never overlap, this particular test ignores the pair.|如果两个图形在竖直方向的投影没有重叠，这项检查就会跳过这一对。
+Otherwise measure only the horizontal gap, from edge to edge, with no metal included.|只要有重叠，就从一条边量到另一条边，只算水平空隙，别把金属也算进去。
+#0|Catch the missing unit|找出少掉的一格
+The minimum clear space on this layer is two grid units.|按照本课的设计规则，这一层金属之间的水平净间距至少要有两格。
+Compare the open strip beside A with the wider channel to the right of B.|先看看模块 A 旁边的空隙，再对比一下模块 B 右侧较宽的那条通道。
+Now put the centre of the lens in the gap that breaks the rule.|请把镜头中心移到违反最小间距规则的那条空隙里，仔细比较一下。
+Aim where the two edges actually face each other, then release the lens.|找准两条边真正面对面的那段范围，对准中间的空白再松手。
+This time we'll need the names of both neighbours to describe our finding.|这次要说清楚发现了什么问题，我们得把两侧相邻图形的名字都记下来。
+#1|From a hit to a marker|从命中到标记
+I'll take those two measurements and turn them into markers we can share.|接下来我来接手，把刚才量到的两个结果转成可以分享的违规标记。
+The first marker belongs on D, and its rule is width on metal one.|第一条标记应该画在模块 D 上，触发的规则是第一金属层的最小线宽。
+We write down the shape, the layer, the measured one and the required three.|在记录里写清图形编号、所在层、实测值一，以及规则下限三。
+For the second marker, highlight the gap between A and B, where one falls short of two.|第二条标记要框住 A 和 B 之间的空隙，实测一格，低于规定的两格。
+A marker tells us where to investigate, while the original geometry stays exactly as it was.|标记告诉我们去哪里复查，画上标记之后，原来的版图几何形状依然保持不变。
+#1|Which checks belong here?|核对检查范围
+Let's bring the upper metal and the small via back into view.|现在把上层的金属和那颗小小的通孔重新放回画面里。
+Rectangle C clears the width limit, and the square via is exactly two units wide.|矩形 C 的短边超过了线宽下限，正方形通孔的宽度恰好是两格。
+The via has its own width rule of two, so that measurement passes as well.|通孔有自己的宽度规则，下限就是两格，所以这次测量也通过了。
+Our emitter collects width results and horizontal spacing results for the two metal layers.|本课的标记生成器收集各层的线宽结果，再合并两个金属层各自的水平间距结果。
+Checking whether the upper metal surrounds the via belongs to a separate enclosure test.|至于上层金属有没有充分包围通孔，那属于另外一项独立的包围规则检查。
+#1|An extra entry|多出来的一条
+Here's a suspicious report, with two entries describing the same narrow strip.|这份报告看起来有点可疑，里面有两条记录都在描述同一根过窄的金属。
+Perhaps two overlapping inspection windows saw D while the scanner moved across the chip.|有可能扫描器在移动过程中，两个互相重叠的检查窗口都看到了模块 D。
+Compare the rule, the layer and the shape identifiers before you trust the total.|先别急着相信报告里的总数，请逐项比对规则、所在层和图形编号。
+Tap the repeated entry in the report to remove one copy, leaving the spacing result intact.|请直接点一下报告里重复的那条，移除一个副本，同时保留间距检查的结果。
+A careful audit should leave exactly one record for each distinct violation.|仔细核对完成之后，每一个独立的违规位置都应该只保留一条有效记录。
+#1|A count can fool you|总数也会骗人
+Two markers look reassuring, but what if someone replaced the gap marker with a width flag on B?|看到两条标记似乎让人放心，可如果有人把间距标记换成了 B 的线宽标记呢？
+The count stays at two, yet B is a false alarm and the real gap is missing.|总数还是二，可是 B 的线宽被误报了，真正有问题的空隙却被漏掉了。
+We can catch both mistakes by measuring the original rectangles again, independently of the report.|我们可以暂时放下这份报告，从原始矩形重新独立测量一遍，同时找出这两个错误。
+Compare the expected records against the submitted ones, including the measurements and limits.|把重新得到的记录和提交的清单逐条对照，连实测值和规则下限也要核实。
+That catches an incorrect value even when the marker sits on the right shape.|这样即使标记框画对了位置，只要数值写错了，我们仍然能够发现问题。
+#1|Close the case|完成验收
+Our final report has one width marker on D and one spacing marker between A and B.|最终报告里，模块 D 有一条线宽标记，模块 A 和 B 之间有一条间距标记。
+Both measurements are one, but they refer to different rules and different pieces of geometry.|虽然两处的实测值都是一，可它们对应的检查规则和几何对象完全不同。
+The report passes our audit precisely because it identifies both outstanding defects.|这份报告之所以能通过验收，正是因为它如实指出了两处依然存在的违规。
+In the next case you'll get a fresh layout and a rather unreliable notebook.|下一桩案件里，你会拿到一张全新的版图，还有一本不太可靠的记录册。
+Sweep the layers, correct the entries and see if your report survives an independent check.|请逐层扫描，纠正清单里的错误，看看你的报告能不能通过最后的独立复查。

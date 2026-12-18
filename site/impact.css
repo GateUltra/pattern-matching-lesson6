@@ -1,0 +1,124 @@
+.player{container:studio / inline-size}
+#end,.mission #landing{isolation:isolate;background:#092822;color:#fff9de;text-align:left;overflow:hidden}
+#end{padding:0 5.8%;gap:0;align-items:flex-start;justify-content:center}
+#end:before,.mission #landing:before{display:none}
+#end #closingScene,#summit{z-index:-1;position:absolute;inset:0;opacity:1;width:100%;height:100%;mask-image:none;pointer-events:none;animation:none}
+.mission .surface,.mission #meter{display:none}
+.mission .bar{padding-bottom:12px}
+.mission #landing{min-height:350px;aspect-ratio:896/435;display:flex;align-items:center;padding:0 4.7%}
+.outText,.missionCopy{width:45%;position:relative}
+.missionCopy{width:43%}
+#end>.outText,#end>.shotControls,#landing>.entryCopy{animation:none}
+#landing #districtScene{inset:0;mask-image:none;transform:none;opacity:1;width:100%;height:100%;z-index:-1}
+#landing .entryCopy{inset-inline:5% 57%}
+#end h2 em{display:inline-block;min-width:1.08em;text-align:center}
+.signalTag,.nextLabel{font:600 clamp(10px,1.38cqw,13px)/1.45 mono,dm,sans-serif;letter-spacing:.072em;text-transform:uppercase}
+.signalTag{display:flex;align-items:center;gap:9px;color:#8ce7c0}
+.signalTag i,.odds i{display:inline-block;background:#e7ffe559;width:1px;height:1em}
+.signalTag svg{border-radius:50%;background:#94e6c7;color:#123831;padding:2px}
+#end h2,.missionCopy h3{font:clamp(35px,5.9cqw,77px)/1.02 display,serif;letter-spacing:-.038em;color:#fff9e8;margin:.32em 0 .23em}
+html:lang(zh) #end h2,html:lang(zh) .missionCopy h3{font:750 clamp(29px,5.42cqw,72px)/1.28 "Microsoft YaHei",sans-serif;letter-spacing:-.02em;margin:.28em 0 .21em}
+#end h2 em,.odds b{font:normal 1.24em/.95 display,serif;color:#ffd484;letter-spacing:-.03em}
+#end .mathStrip{font:500 clamp(13px,1.95cqw,23px) mono;letter-spacing:.01em;display:flex;align-items:center;gap:.55em;color:#c3ded1}
+.mathStrip span{background:#81ecc527;color:#a1ffd4;padding:.2em .52em;border:1px solid #69cca245;border-radius:6px;font-size:.87em}
+.outText .nextLabel{margin-top:clamp(20px,5.2cqw,78px);display:flex;align-items:center;gap:10px;color:#ffcb70}
+.nextLabel:before{content:'';display:block;width:24px;height:2px;background:#ffcc79}
+#end .outText p,.missionCopy p{font-size:clamp(14px,1.88cqw,21px);font-weight:460;color:#daf0e4;margin:.6em 0 1.27em;line-height:1.6;max-width:96%;text-wrap:pretty}
+#end .takeLead,.missionCopy .takeLead{display:flex;align-items:center;gap:11px;padding:.86em 1.25em;background:linear-gradient(105deg,#ffdb86,#ffb640);border:1px solid #ffdd95;box-shadow:0 3px 27px #f8b23b26,inset 0 1px #fff5c199;color:#13362c;border-radius:10px;font-weight:760;font-size:clamp(14px,1.9cqw,20px);position:relative;overflow:hidden}
+#end .takeLead:hover,.missionCopy .takeLead:hover{background:#ffe191;box-shadow:0 0 25px #f0c86755}
+.takeLead svg:last-child{margin-left:1.2em;transition:transform .2s}
+.takeLead:hover svg:last-child{transform:translateX(4px)}
+.takeLead:after{content:'';position:absolute;inset:0;background:linear-gradient(110deg,transparent 28%,#fff7c675 50%,transparent 65%);animation:glint 3.5s 1s infinite;pointer-events:none}
+.afterLinks{display:flex;align-items:center;gap:15px;margin-top:1.1em}
+#end .afterLinks button{padding:6px 3px;font-size:clamp(13px,1.72cqw,18px);color:#def5ea;background:none;border:0}
+#end .afterLinks button:hover{color:#ffce75}
+.shotControls{position:absolute;top:14px;right:14px;z-index:4;display:flex;gap:6px;align-items:center}
+#end .shotControls button,#landing .shotControls button{height:32px;padding:0 10px;display:inline-flex;align-items:center;gap:6px;color:#f3f9de;background:#031b19aa;border-radius:19px;border:1px solid #c6f1ce63;font-size:12px;backdrop-filter:blur(7px);white-space:nowrap}
+#end .shotControls .motionBtn,#landing .shotControls .motionBtn{padding:0;width:32px;justify-content:center}
+#end .shotControls button:hover,#landing .shotControls button:hover{background:#286258}
+.shotControls button:focus-visible{outline:2px solid #ffca6e;outline-offset:2px}
+.shotControls button:active{transform:none}
+.missionCopy .signalTag{color:#ffcf78}
+.rank{letter-spacing:-2px;font:700 14px dm;color:#ffc75b}
+.missionCopy h3{font-size:clamp(36px,5cqw,68px);text-wrap:balance}
+html:lang(zh) .missionCopy h3{font-size:clamp(29px,5.6cqw,70px)}
+.missionCopy p{font-size:clamp(13px,1.71cqw,19px);max-width:91%}
+.odds{display:flex;align-items:center;gap:1em;font-size:clamp(13px,1.75cqw,20px);color:#fff7e3;margin:1.1em 0}
+.odds b{font-size:1.65em;vertical-align:-.03em}
+.missionRules{padding:18px 21px}
+.missionRules h3{margin-bottom:13px}
+.briefRule{display:flex;align-items:center;gap:10px;border-top:1px solid #d7e4d9;font-size:14px;padding:9px 0}
+.briefRule i{font:12px mono;color:#678479}
+.briefRule b{margin-left:auto;font:700 15px mono;color:#175140}
+.missionRules p{margin:11px 0 3px;color:#435e52}
+#compass{margin:2px 4.3% 6px;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:37px;padding-left:6px}
+#compass .reading{font-size:14px;color:#204738;line-height:1.55;font-weight:600;text-wrap:pretty}
+#compass .reading>span,.prediction span{white-space:nowrap}
+#compass .coachMore{flex-shrink:0;border:1px solid #d8ac58;color:#613c05;background:#fff0c8;border-radius:9px;padding:8px 12px;font-size:13px}
+#compass .coachMore:hover{background:#ffd888}
+#compass.revealed{background:#fff4da;border:1px solid #e4c283;box-shadow:inset 4px 0 #e5a93f;padding:9px 12px 9px 17px;border-radius:11px}
+#compass.revealed .coachMore{border:0;background:#fbe5b4}
+.adviceLine,.prediction{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 14px}
+.adviceLine strong{color:#123d31;font-weight:800;font-size:16px}
+.prediction{margin-top:3px;font-size:13px;color:#4d503b;font-variant-numeric:tabular-nums}
+.reading .wireAdvice{font-size:clamp(12px,1.52cqw,14px);line-height:1.47;margin-top:3px;font-weight:500;color:#3b5b51}
+.reading .better{color:#006748}
+.reading .worse{color:#93480d}
+.targetPair rect{animation:run-trace 2.4s linear infinite}
+@keyframes run-trace{to{stroke-dashoffset:-76}}
+.expert .surface{animation:boardIn .55s ease-out}
+@keyframes boardIn{from{opacity:0;transform:translateY(6px) scale(.99)}to{opacity:1;transform:none}}
+.player.expert:is(:fullscreen,.max) .surface,.player.expert:is(:fullscreen,.max) #view{max-height:calc(100dvh - 363px)}
+.player.expert:is(:fullscreen,.max) .bar,.player.mission:is(:fullscreen,.max) .bar{position:static}
+.player.mission:is(:fullscreen,.max) #landing{max-height:calc(100dvh - 243px)}
+@container studio (max-width:740px){
+ .outText{width:48%}
+ #end .outText p,.missionCopy p{font-size:14px;line-height:1.48}
+ #end .nextLabel{margin-top:23px}
+ .missionCopy{width:44%}
+ #compass .reading{font-size:13px}
+ #compass .coachMore{padding:7px 9px}
+}
+@container studio (min-width:560px) and (max-width:740px){
+ #landing .entryCopy{inset:0 55% 0 5%;text-align:left;align-items:flex-start}
+}
+@container studio (max-width:559px){
+ #end{padding:0 6% 4%;justify-content:flex-end;text-align:center}
+ #end .outText{width:100%}
+ .outText>*,.missionCopy>*{justify-content:center}
+ #end h2,html:lang(zh) #end h2{font-size:26px;line-height:1.1;margin:7px 0 8px}
+ #end h2 br{display:none}
+ #end h2 br:after{content:" "}
+ #end .outText p{display:none}
+ .outText .nextLabel{font-size:10.5px}
+ #end .nextLabel{margin:13px 0 10px}
+ #end .takeLead,.missionCopy .takeLead{margin:auto;font-size:14px;padding:10px 14px}
+ #end .afterLinks{margin:6px 0 0;gap:21px}
+ .mission #landing{min-height:424px;justify-content:center;align-items:flex-end;text-align:center;padding:0 6% 5%}
+ .missionCopy{width:100%}
+ .missionCopy h3,html:lang(zh) .missionCopy h3{font-size:28px;margin:5px 0}
+ .odds{margin:7px 0}
+ .missionCopy p{max-width:100%;font-size:13px;line-height:1.4;margin:8px 0 12px}
+ #compass{margin-inline:3%;gap:6px;padding-left:0}
+ #compass.revealed{padding:6px 6px 6px 12px;align-items:start}
+ #compass .reading{font-size:12px}
+ #compass .coachMore{font-size:11.5px;padding:8px 6px;gap:3px}
+ #compass .coachMore svg{width:14px}
+ .adviceLine strong{font-size:14px}
+ .prediction{font-size:11.5px;gap:2px 8px}
+ .shotControls{top:9px;right:9px}
+ #end .shotControls button,#landing .shotControls button{height:28px;padding:0 7px;font-size:11px}
+ #end .shotControls .motionBtn,#landing .shotControls .motionBtn{width:28px}
+ #landing .entryCopy{inset:46% 6% 4%;text-align:center;align-items:center}
+ .lobby #landing{min-height:405px}
+}
+@media(max-height:550px) and (orientation:landscape){
+ .player:is(:fullscreen,.max) #end{min-height:100%;height:max-content;padding-block:12px}
+ .player:is(:fullscreen,.max) #end h2,.player:is(:fullscreen,.max) .missionCopy h3{font-size:26px}
+ .player:is(:fullscreen,.max) #end p,.player:is(:fullscreen,.max) .missionCopy p{font-size:13px}
+ .player:is(:fullscreen,.max) #end .nextLabel,.player:is(:fullscreen,.max) .odds{margin:.5em 0}
+ .player.mission:is(:fullscreen,.max) #landing{min-height:252px}
+}
+@media(prefers-reduced-motion:reduce){
+ #end .outText>*,.missionCopy,.missionCopy>*,.takeLead:after,.targetPair rect,.expert .surface{animation:none}
+}

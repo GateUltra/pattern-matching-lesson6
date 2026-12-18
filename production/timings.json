@@ -1,0 +1,672 @@
+{
+ "cast": {
+  "cast": [
+   "en-GB-Ryan",
+   "en-US-Aria"
+  ],
+  "time": [
+   0.0,
+   4.83,
+   9.295,
+   13.125,
+   17.762,
+   22.55,
+   27.55,
+   32.437,
+   37.164,
+   42.05,
+   46.675,
+   51.175,
+   54.914,
+   58.959,
+   62.857,
+   67.806,
+   73.295,
+   77.806,
+   82.045,
+   86.602,
+   92.411,
+   96.082,
+   100.195,
+   103.752,
+   107.786,
+   113.101,
+   117.112,
+   121.606,
+   125.998,
+   131.33,
+   137.821,
+   141.534,
+   146.97,
+   151.522,
+   156.798,
+   162.56,
+   167.491,
+   172.905,
+   177.847,
+   183.502,
+   189.49,
+   195.202,
+   200.03,
+   205.903,
+   211.421,
+   216.763,
+   222.258,
+   227.476,
+   232.821,
+   237.315,
+   243.442
+  ],
+  "msg": {
+   "narrow": "c5d53aefa31bed3a76",
+   "metal": "ee388e70cc2f09aee0",
+   "gap": "c8f60a86573708b206",
+   "space": "e9cfe9dec5220ae954",
+   "dedup": "cbeb2a3fbb09bb81db",
+   "keep": "2b3d25be5dbd2b5522",
+   "audit": "ce5ce5a5720b7fe1ac",
+   "fail": "ed2b97d426fae70cb9",
+   "win": "9d47c16288bdcca127"
+  },
+  "segments": [
+   {
+    "id": "0",
+    "voice": "en-GB-RyanNeural",
+    "rate": "-12%",
+    "sha": "876b45cde2906d911492fea248f35360131bc13801d626130486be2dc679d7ef"
+   },
+   {
+    "id": "1",
+    "voice": "en-GB-RyanNeural",
+    "rate": "-12%",
+    "sha": "823fbc5a636480c0d4e4ad10b24fe59a18b515c628a1d4581383f4c1b290af05"
+   },
+   {
+    "id": "2",
+    "voice": "en-GB-RyanNeural",
+    "rate": "-12%",
+    "sha": "c385ab26f6161387ad9a0f47eeaa8da5bb8f0f8a194ba0c1782bb032230ab1b7"
+   },
+   {
+    "id": "3",
+    "voice": "en-GB-RyanNeural",
+    "rate": "-12%",
+    "sha": "2d7682218d0f78b62963f1cbeebc1a3fc777a3ef0aca479c0d0ed3a4743094b6"
+   },
+   {
+    "id": "4",
+    "voice": "en-GB-RyanNeural",
+    "rate": "-12%",
+    "sha": "7a28805f9c4290d36a3059a0af0ed39f52843784e09aee306352b5fa7948ea97"
+   },
+   {
+    "id": "5",
+    "voice": "en-US-AriaNeural",
+    "rate": "-13%",
+    "sha": "d67825fe398b28fbed9543d729bc3b77bd7f3643d32af2fc17889b179fc99f56"
+   },
+   {
+    "id": "6",
+    "voice": "en-US-AriaNeural",
+    "rate": "-13%",
+    "sha": "ea422ce374dce15e65773b6e960948eaffbfddf24c16b8b1639f1f498960b337"
+   },
+   {
+    "id": "7",
+    "voice": "en-US-AriaNeural",
+    "rate": "-13%",
+    "sha": "d66e4bf3f02597c1fb8fbd976821f268395427247ba4db636a534a3e3fb1cd20"
+   },
+   {
+    "id": "8",
+    "voice": "en-US-AriaNeural",
+    "rate": "-13%",
+    "sha": "40277e3c6406f52d383d2e99a26c9aa775e621741ddbfb96834d5d019d84eecb"
+   },
+   {
+    "id": "9",
+    "voice": "en-US-AriaNeural",
+    "rate": "-13%",
+    "sha": "41289d36fb1ad72765581b5c0630caea6f10f82d996f63e0a44a61ba99ecda11"
+   }
+  ],
+  "masterTempo": 1.25,
+  "sourceTempo": 1.25
+ },
+ "zh": {
+  "cast": [
+   "zh-CN-Yunxi",
+   "zh-CN-Xiaoxiao"
+  ],
+  "time": [
+   0.0,
+   4.521,
+   10.122,
+   14.01,
+   18.878,
+   24.029,
+   29.08,
+   34.559,
+   39.406,
+   44.406,
+   50.362,
+   55.474,
+   60.392,
+   65.014,
+   70.25,
+   76.869,
+   81.44,
+   86.614,
+   91.042,
+   95.971,
+   102.338,
+   107.256,
+   112.368,
+   117.031,
+   121.399,
+   127.885,
+   132.978,
+   138.603,
+   144.135,
+   149.426,
+   156.368,
+   161.129,
+   166.482,
+   171.837,
+   178.524,
+   185.005,
+   190.578,
+   196.213,
+   201.911,
+   207.65,
+   214.373,
+   220.321,
+   225.717,
+   232.07,
+   238.394,
+   244.622,
+   250.446,
+   256.133,
+   262.07,
+   267.226,
+   273.874
+  ],
+  "msg": {
+   "narrow": "7aaadcb7abab303700",
+   "metal": "616393e3e9860b2317",
+   "gap": "0c00f51b4b15c40241",
+   "space": "b4fdb69da8c0e494e6",
+   "dedup": "9f1bfdab7b086169c7",
+   "keep": "2e8d6707fb26c7aefb",
+   "audit": "38eea8030b5f52f576",
+   "fail": "70bdef2c36a7952003",
+   "win": "e79a9d5de4446ba31d"
+  },
+  "segments": [
+   {
+    "id": "0",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "-2%",
+    "sha": "51d21936fbfa8d4478004c0c6c036c8c9ed6d8b7ea3f17607f2251cc623e8b34"
+   },
+   {
+    "id": "1",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "-2%",
+    "sha": "4e2f255598df4fc4bd1b4e49ff20191022c0a11c3a573a5ef30fada3379f8193"
+   },
+   {
+    "id": "2",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "-2%",
+    "sha": "b48cf5505db2f7307cffb4152a15d40f54c58f51411316c15367660c8f328ee6"
+   },
+   {
+    "id": "3",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "-2%",
+    "sha": "463f2481f3a2d2a0ca95c82f6e4d48103857eda28db23a0d6369110b24d6057f"
+   },
+   {
+    "id": "4",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "-2%",
+    "sha": "d03f75352263232ad2267d0c6d560590a943f7a2eedc47c8ce7b63fe2ccc55b5"
+   },
+   {
+    "id": "5",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-4%",
+    "sha": "6db5fcb995d48b2a18e0ec814f4acc2074863afb1ce28ea0860f0474bc85f899"
+   },
+   {
+    "id": "6",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-4%",
+    "sha": "2b51230c0b5c5fb5047a2435bdb66fc5f1e87a525bc7515e372467b9d9c3ebba"
+   },
+   {
+    "id": "7",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-4%",
+    "sha": "e428e87c8c301607a26cd939f77a5581d22984987ba32df8714afe63e45ba899"
+   },
+   {
+    "id": "8",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-4%",
+    "sha": "2ad33dd5fc4c57b09fef0218d8935401585cf80e4725adf78838eccd87503ee3"
+   },
+   {
+    "id": "9",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-4%",
+    "sha": "4b33fb5ecd32522f554feb840cc22d0bcccfa56fa8bb4197c3ca6fee18b6ecc0"
+   }
+  ],
+  "masterTempo": 1.25,
+  "sourceTempo": 1.25
+ },
+ "us": {
+  "cast": [
+   "en-US-Andrew",
+   "en-US-Aria"
+  ],
+  "time": [
+   0.0,
+   4.728,
+   9.402,
+   12.706,
+   17.053,
+   21.195,
+   26.186,
+   30.76,
+   35.145,
+   40.145,
+   44.467,
+   48.881,
+   52.612,
+   56.62,
+   60.59,
+   65.407,
+   70.737,
+   75.147,
+   79.381,
+   84.017,
+   90.123,
+   93.594,
+   97.615,
+   100.742,
+   104.688,
+   109.717,
+   113.85,
+   118.48,
+   123.004,
+   128.498,
+   135.185,
+   139.01,
+   144.611,
+   149.3,
+   154.735,
+   160.672,
+   165.752,
+   171.33,
+   176.422,
+   182.248,
+   188.416,
+   194.302,
+   199.275,
+   205.326,
+   211.011,
+   216.515,
+   222.175,
+   227.552,
+   233.058,
+   237.688,
+   244.0
+  ],
+  "msg": {
+   "narrow": "51d80df0bca5059d6c",
+   "metal": "cd77b9895b802bd309",
+   "gap": "c0db746e629f6ade46",
+   "space": "aa163a7c28d8b2999a",
+   "dedup": "cbeb2a3fbb09bb81db",
+   "keep": "2b3d25be5dbd2b5522",
+   "audit": "ce5ce5a5720b7fe1ac",
+   "fail": "ed2b97d426fae70cb9",
+   "win": "9d47c16288bdcca127"
+  },
+  "segments": [
+   {
+    "id": "0",
+    "voice": "en-US-AndrewNeural",
+    "rate": "-18%",
+    "sha": "04a22ddd9d061e1dec4cbf93edd03064d0bef6960c11946f0dc699255b0b6baf"
+   },
+   {
+    "id": "1",
+    "voice": "en-US-AndrewNeural",
+    "rate": "-18%",
+    "sha": "8920eb48e470b5e13844474c185d8a062d4d4b4dba19822b8299e283d8d4d4ed"
+   },
+   {
+    "id": "2",
+    "voice": "en-US-AndrewNeural",
+    "rate": "-18%",
+    "sha": "bb93308b3e9e5a5084e3e01e84082a71ff9d8d090425aed5a2736884b6691628"
+   },
+   {
+    "id": "3",
+    "voice": "en-US-AndrewNeural",
+    "rate": "-18%",
+    "sha": "b097cd236bd21f0b08088b667d300c9138b9e65455541034ead4759d6b2e3acb"
+   },
+   {
+    "id": "4",
+    "voice": "en-US-AndrewNeural",
+    "rate": "-18%",
+    "sha": "0594242475f94b30d6cfde0ab571da99092f77250d5b6ba340467b3855d9cde7"
+   },
+   {
+    "id": "5",
+    "voice": "en-US-AriaNeural",
+    "rate": "-13%",
+    "sha": "d67825fe398b28fbed9543d729bc3b77bd7f3643d32af2fc17889b179fc99f56"
+   },
+   {
+    "id": "6",
+    "voice": "en-US-AriaNeural",
+    "rate": "-13%",
+    "sha": "ea422ce374dce15e65773b6e960948eaffbfddf24c16b8b1639f1f498960b337"
+   },
+   {
+    "id": "7",
+    "voice": "en-US-AriaNeural",
+    "rate": "-13%",
+    "sha": "d66e4bf3f02597c1fb8fbd976821f268395427247ba4db636a534a3e3fb1cd20"
+   },
+   {
+    "id": "8",
+    "voice": "en-US-AriaNeural",
+    "rate": "-13%",
+    "sha": "40277e3c6406f52d383d2e99a26c9aa775e621741ddbfb96834d5d019d84eecb"
+   },
+   {
+    "id": "9",
+    "voice": "en-US-AriaNeural",
+    "rate": "-13%",
+    "sha": "41289d36fb1ad72765581b5c0630caea6f10f82d996f63e0a44a61ba99ecda11"
+   }
+  ],
+  "masterTempo": 1.25,
+  "sourceTempo": 1.2133032786885247
+ },
+ "gb": {
+  "cast": [
+   "en-GB-Ryan",
+   "en-GB-Sonia"
+  ],
+  "time": [
+   0.0,
+   4.83,
+   9.295,
+   13.125,
+   17.762,
+   22.55,
+   27.55,
+   32.437,
+   37.164,
+   42.05,
+   46.675,
+   51.175,
+   54.914,
+   58.959,
+   62.857,
+   67.806,
+   73.295,
+   77.806,
+   82.045,
+   86.602,
+   92.411,
+   96.082,
+   100.195,
+   103.752,
+   107.786,
+   113.101,
+   117.227,
+   121.722,
+   126.595,
+   132.4,
+   139.069,
+   142.931,
+   148.747,
+   153.54,
+   159.195,
+   165.037,
+   170.026,
+   175.428,
+   180.428,
+   186.474,
+   192.773,
+   198.658,
+   203.52,
+   209.727,
+   215.462,
+   220.91,
+   226.439,
+   231.634,
+   237.127,
+   241.773,
+   248.03
+  ],
+  "msg": {
+   "narrow": "c5d53aefa31bed3a76",
+   "metal": "ee388e70cc2f09aee0",
+   "gap": "c8f60a86573708b206",
+   "space": "e9cfe9dec5220ae954",
+   "dedup": "d8d63bf366adaf6bb4",
+   "keep": "50db9d86bf02eb6434",
+   "audit": "0ff87b8cc2451faacf",
+   "fail": "2458f49e7e2fcc319d",
+   "win": "625cc1d647e6aea9e3"
+  },
+  "segments": [
+   {
+    "id": "0",
+    "voice": "en-GB-RyanNeural",
+    "rate": "-12%",
+    "sha": "876b45cde2906d911492fea248f35360131bc13801d626130486be2dc679d7ef"
+   },
+   {
+    "id": "1",
+    "voice": "en-GB-RyanNeural",
+    "rate": "-12%",
+    "sha": "823fbc5a636480c0d4e4ad10b24fe59a18b515c628a1d4581383f4c1b290af05"
+   },
+   {
+    "id": "2",
+    "voice": "en-GB-RyanNeural",
+    "rate": "-12%",
+    "sha": "c385ab26f6161387ad9a0f47eeaa8da5bb8f0f8a194ba0c1782bb032230ab1b7"
+   },
+   {
+    "id": "3",
+    "voice": "en-GB-RyanNeural",
+    "rate": "-12%",
+    "sha": "2d7682218d0f78b62963f1cbeebc1a3fc777a3ef0aca479c0d0ed3a4743094b6"
+   },
+   {
+    "id": "4",
+    "voice": "en-GB-RyanNeural",
+    "rate": "-12%",
+    "sha": "7a28805f9c4290d36a3059a0af0ed39f52843784e09aee306352b5fa7948ea97"
+   },
+   {
+    "id": "5",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "-13%",
+    "sha": "584d6d0aa193be2da23a63dbd25e76b5ba281792920472ffbbafef9ed05c1c8e"
+   },
+   {
+    "id": "6",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "-13%",
+    "sha": "1c78c313cb80ce061dc109ebcea03e8a2344586f2a9555b68acbf238ba7d2c16"
+   },
+   {
+    "id": "7",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "-13%",
+    "sha": "76f8e286277bc7778baa3a0999654413120e4b2fedcdffdd335ebc496eaaddd3"
+   },
+   {
+    "id": "8",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "-13%",
+    "sha": "edecc53ddd0fe1878219bb7a3f1f34f12fb15de4298de4aad7d93ebd8ba15368"
+   },
+   {
+    "id": "9",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "-13%",
+    "sha": "2d5230239b8ac049ad2ec37ce69fdf2c12faa40413a60a3872ae0d8173666a44"
+   }
+  ],
+  "masterTempo": 1.25,
+  "sourceTempo": 1.25
+ },
+ "ind": {
+  "cast": [
+   "en-IN-Prabhat",
+   "en-IN-Neerja"
+  ],
+  "time": [
+   0.0,
+   5.059,
+   10.361,
+   14.095,
+   18.97,
+   23.734,
+   28.513,
+   33.427,
+   38.544,
+   43.904,
+   48.492,
+   53.145,
+   56.927,
+   61.455,
+   66.001,
+   71.125,
+   76.9,
+   81.747,
+   86.197,
+   90.985,
+   97.123,
+   100.635,
+   105.501,
+   109.119,
+   113.414,
+   119.087,
+   123.093,
+   127.224,
+   131.413,
+   136.697,
+   143.175,
+   146.752,
+   151.723,
+   156.127,
+   161.293,
+   166.772,
+   171.422,
+   176.422,
+   181.003,
+   186.11,
+   192.023,
+   197.484,
+   202.143,
+   207.924,
+   213.12,
+   217.982,
+   223.903,
+   228.863,
+   234.01,
+   238.297,
+   244.0
+  ],
+  "msg": {
+   "narrow": "e0f78418c72fafbd8e",
+   "metal": "79afa69c5c5ece1481",
+   "gap": "8e477b0c0dc44e3b0b",
+   "space": "0d7b175514835e974c",
+   "dedup": "85efe68561949fa2a0",
+   "keep": "781f64585d36ed6625",
+   "audit": "1feb2d547af94fe5ce",
+   "fail": "05d335275fb72a5bb6",
+   "win": "11b9d115428859dea9"
+  },
+  "segments": [
+   {
+    "id": "0",
+    "voice": "en-IN-PrabhatNeural",
+    "rate": "+6%",
+    "sha": "940868148f25d1accda2f51a63365bd5e796749649389c90be3d16241a6aefc9"
+   },
+   {
+    "id": "1",
+    "voice": "en-IN-PrabhatNeural",
+    "rate": "+6%",
+    "sha": "7c61c8c219a14b008121ea4240088441408695db1d0be881aadaedd433356009"
+   },
+   {
+    "id": "2",
+    "voice": "en-IN-PrabhatNeural",
+    "rate": "+6%",
+    "sha": "787a4e752a116931d00ea3d9697a691e5e2ca3572c29367f0e95130183739c5e"
+   },
+   {
+    "id": "3",
+    "voice": "en-IN-PrabhatNeural",
+    "rate": "+6%",
+    "sha": "8a27edb0272a1dd9edd2ca1def1f01d7d4b762cf57fbdee629ec7da0d1acda2e"
+   },
+   {
+    "id": "4",
+    "voice": "en-IN-PrabhatNeural",
+    "rate": "+6%",
+    "sha": "6a62f787ca842dd338b662320d6997212b68f389f38c20fe962359dcef40aaa4"
+   },
+   {
+    "id": "5",
+    "voice": "en-IN-NeerjaNeural",
+    "rate": "+5%",
+    "sha": "d11381fa545d1375b1c6dfc07be383b90437e8dbfe96affb6eef30890c1cf93d"
+   },
+   {
+    "id": "6",
+    "voice": "en-IN-NeerjaNeural",
+    "rate": "+5%",
+    "sha": "aafae6b207db94117387f4f2027fca2a7d9d38d9f4c4e4e4b275498bd4f3f734"
+   },
+   {
+    "id": "7",
+    "voice": "en-IN-NeerjaNeural",
+    "rate": "+5%",
+    "sha": "9095d0f8efe298ff0cc59cf554ca5615c64013c4ba6cd5045b18807d485eec8a"
+   },
+   {
+    "id": "8",
+    "voice": "en-IN-NeerjaNeural",
+    "rate": "+5%",
+    "sha": "9b1f2cb8e8771abcd04bdc45446a3d7e6e8ce486ec2c42dfff68fa0103687327"
+   },
+   {
+    "id": "9",
+    "voice": "en-IN-NeerjaNeural",
+    "rate": "+5%",
+    "sha": "a80e44f4bb597f76bc782b4b3ddad057ccb12d950ecd79138830a4e82e77ec63"
+   }
+  ],
+  "masterTempo": 1.25,
+  "sourceTempo": 1.2190081967213116
+ }
+}

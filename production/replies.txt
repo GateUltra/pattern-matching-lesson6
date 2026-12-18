@@ -1,0 +1,9 @@
+pm|0|narrow|Exactly. D is only one unit wide, and we need three.|找到了。模块 D 的宽度只有一格，规则要求至少三格。
+pm|0|metal|Measure the thin side. Three is still legal, so look for something narrower.|请量一量短边。三格仍然合法，再找一找更窄的金属。
+pm|0|gap|Good find. There's only one unit between A and B, where we need two.|找对了。A 和 B 之间只留了一格，规则要求至少两格。
+pm|0|space|Aim at the empty space between facing edges, not the metal.|请对准两条相对边之间的空隙，避开金属本身。
+pm|1|dedup|Exactly. One width and one spacing violation remain, each recorded once.|完全正确。还剩一处线宽违规和一处间距违规，各记录一次。
+pm|1|keep|That gap is real. Find two entries with the same rule and shape.|这处间距违规是真的。请找出规则和图形都相同的两条记录。
+pm|1|audit|Good catch. The total was right, but the report needed both corrections.|找得好。虽然总数没错，报告里仍然有两处需要修正。
+pm|1|fail|Check the ledger again. Compare the shapes and the rule, one entry at a time.|请再核对一次清单。逐条比较图形编号和规则。
+pm|1|win|Every marker matches the independent measurement. Case closed.|每一条标记都和独立测量的结果一致。可以结案了。

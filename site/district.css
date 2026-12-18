@@ -1,0 +1,132 @@
+.surface{position:relative;display:grid;align-items:center;aspect-ratio:896/399;width:100%}
+#liveChecks{display:none}
+.player:is(.max,:fullscreen) #liveChecks{display:flex}
+#liveChecks{gap:4px 16px;justify-content:center;flex-wrap:wrap;align-items:center;padding:5px 6px;font-size:12px;color:#855211}
+#liveChecks b{font:600 12px mono}
+#liveChecks .good{color:#126044}
+#end .row button:last-child{background:var(--gold);border-color:var(--gold);color:var(--pine)}
+#end .row button:last-child:hover{background:#ffdf9d}
+
+#scanline{position:absolute;top:4%;bottom:4%;width:2px;pointer-events:none;background:linear-gradient(transparent,#ffeb92 12%,#fffcec,#ffeb92 88%,transparent);box-shadow:0 0 13px 3px #ffd15f91;z-index:1}
+#movie{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none}
+.surface:has(#movie:not([hidden])){background:radial-gradient(ellipse at 52% 70%,#cee1cc55,transparent 67%);aspect-ratio:896/399;display:grid;align-items:center}
+#instruction{font-size:14px;line-height:1.45;text-align:center;font-weight:650;margin:0 auto 3px;padding:3px 12px;color:#205344}
+#instruction:before{content:'';display:inline-block;background:#f1ad36;border-radius:2px;width:8px;height:8px;transform:rotate(45deg);margin:0 9px 1px 0}
+.player:not(.active) #listen{display:none}
+.mentor.captionless{min-height:82px}
+.captionless #portrait{width:65px}
+#player:is(.challenge,.practice) #transport{display:flex;justify-content:flex-end;min-height:55px;gap:9px}
+#player:is(.challenge,.practice) #transport :is(#play,#back,#clock,.scrub,#total){display:none}
+#transport #listen{margin-right:auto;color:#ffdfa1;font-size:13px;white-space:nowrap;gap:5px}
+#transport #listen.blocked{background:var(--gold);color:var(--pine)}
+#links{margin-top:13px;justify-content:space-around}
+#links .ticket{display:flex;position:relative;overflow:hidden;text-align:left;background:linear-gradient(100deg,#124139,#175d4a);color:#fff6db;border:1px solid #185745;flex:1;padding:9px 13px;gap:11px;box-shadow:0 4px 14px #153e3517;border-radius:12px}
+#links .ticket:after{content:'';position:absolute;inset:0;background:linear-gradient(111deg,transparent 38%,#ffe3a42c 49%,transparent 66%);animation:glint 6s infinite;pointer-events:none}
+#links .ticket:hover{background:#1f6d53}
+.ticket span{flex:1}
+.ticket small{display:block;color:#ffcf78;font-size:10px;margin-bottom:2px}
+.cubeIcon{display:grid;place-items:center;height:38px;width:38px;color:#ffd180;border:1px solid #e2c27066;background:#ffee9410;border-radius:10px}
+.cubeIcon svg{animation:hovering 2.8s infinite ease-in-out}
+@keyframes hovering{50%{transform:translateY(-3px)}}
+@keyframes glint{0%,67%{transform:translateX(-115%)}100%{transform:translateX(115%)}}
+@keyframes arrive{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.lobby .surface,.lobby #meter{display:none}
+.lobby .bar{padding-bottom:13px}
+#landing,#end{isolation:isolate;overflow:hidden;color:#fff7df;background:radial-gradient(ellipse at 75% 49%,#277365,#123f37 56%,#0b342e)}
+#landing{position:relative;width:100%;aspect-ratio:896/410;min-height:335px}
+#landing:before,#end:before{content:'';position:absolute;inset:0;z-index:-2;background:repeating-linear-gradient(26.565deg,transparent 0 28px,#ecfbc810 28px 29px),repeating-linear-gradient(-26.565deg,transparent 0 28px,#ecfbc811 28px 29px);mask-image:linear-gradient(to right,#0003,#000)}
+#districtScene,#closingScene{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:-1;pointer-events:none}
+#districtScene{transform:translateX(10%);mask-image:linear-gradient(90deg,transparent 24%,black 39%)}
+.entryCopy{position:absolute;inset:0 60% 0 5%;display:flex;flex-direction:column;align-items:start;justify-content:center;animation:arrive .8s both}
+.entryCopy small{font:600 clamp(10px,.85vw,12px) mono;letter-spacing:1.2px;color:#ffcb74}
+.entryCopy h3{font:clamp(36px,4.7vw,70px)/1.03 display,serif;margin:14px 0 8px;letter-spacing:-1.6px;text-wrap:balance}
+html:lang(zh) .entryCopy h3{font:bold clamp(32px,3.7vw,56px)/1.25 "Microsoft YaHei",sans-serif;letter-spacing:.04em}
+.entryCopy p{font-size:clamp(14px,1.2vw,18px);color:#d4e8d7;line-height:1.65;margin:5px 0 22px;text-wrap:pretty}
+.entryCopy button{padding:12px 19px;gap:18px;box-shadow:0 4px 20px #0b261e55}
+.entryCopy button:hover,#end button:last-child:hover{background:#ffdb91}
+#closingScene{opacity:.35;left:9%;top:2%;mask-image:linear-gradient(-65deg,#000 10%,transparent 66%)}
+#end{align-items:flex-start;padding:6%;text-align:left}
+#end>*:not(canvas){animation:arrive .75s both}
+#end p{max-width:60%;line-height:1.6}
+#end .row{animation-delay:.24s;justify-content:start}
+.coursepath{padding:18px 14px 12px}
+.progressLine{display:flex;align-items:center;justify-content:space-between;font-size:17px;padding:0 3px}
+.progressLine b{font:600 14px mono;color:var(--green)}
+.districtProgress{display:flex;gap:4px;margin:11px 3px 14px}
+.districtProgress i{flex:1;height:5px;background:#dce7db;border-radius:8px}
+.districtProgress i.cleared{background:#18835d}
+.level{display:grid;width:100%;grid-template-columns:34px minmax(0,1fr) auto;text-align:left;gap:10px;padding:8px 9px;margin:3px 0}
+.level.now{background:#e0f1e3;color:#0d4735}
+.level b{display:grid;place-items:center;background:#ecf0e9;border-radius:9px;height:33px;font:600 13px mono}
+.level.now b{background:var(--pine);color:#ffe5a6}
+.level.cleared b{background:#167655;color:white}
+.level small{display:grid;justify-items:end;gap:3px;font-size:11px;line-height:1.25;color:#507163}
+.level small i{display:flex;align-items:center;gap:3px;font-style:normal;white-space:nowrap;color:#45675b}
+.level small i svg{color:#167655;stroke-width:2.6}
+.level.cleared small i{color:#116041;font-weight:750}
+.goal{border-top:1px solid var(--line);padding:14px 19px;background:#fcfbf4}
+.goal p{font-size:14px;line-height:1.6;margin:0 0 10px}
+.goal p b{font:600 13px mono;color:var(--green);margin-right:5px}
+.passLabel{font-size:13px;font-weight:700;color:#875500;text-align:center;margin:13px 0 10px;padding:8px;display:flex;align-items:center;gap:8px;justify-content:center;border-radius:8px;background:#ffedc5}
+.passLabel.approved{background:#146749;color:#fff;animation:arrive .42s both}
+.checkline{padding:9px 0}
+.checkline i{font:600 15px mono;color:#9a6513}
+.checkline b{font:600 13px mono;color:#875500}
+.checkline.green i,.checkline.green b{color:#146749}
+.actionline{display:flex;gap:5px;margin-top:8px}
+.actionline button{font-size:13px;flex:1;white-space:nowrap}
+.console{margin-top:16px;border-top:1px solid #ccdcd1;padding:12px 0 4px}
+.console summary{cursor:pointer;font:600 12px mono,"Microsoft YaHei",sans-serif;color:#3f665a}
+.console input{width:100%;padding:9px 11px;margin:10px 0 3px;border-radius:6px;font:14px mono;background:#113e35;color:#fff4d4;border:none}
+.console input::placeholder{color:#aecbbb}
+#tools .netlist{display:flex;gap:5px;flex-wrap:wrap;justify-content:center;flex:1 1 auto}
+#tools .netlist button{font:600 12px mono;letter-spacing:-.45px;height:31px;padding:4px 8px}
+#tools .netlist .over{color:#9b4119;border-color:#d79d5a;background:#fff6df}
+#tools .netlist .selected{color:#fff;border-color:#164638;background:#164638}
+#tools .netlist .selected.over{color:#ffd677}
+.player:is(:fullscreen,.max) .bar{z-index:2}
+.player:is(:fullscreen,.max) .surface{max-height:calc(100dvh - 255px)}
+.player:is(:fullscreen,.max) #landing{max-height:calc(100dvh - 258px);min-height:0}
+@media(max-width:1140px){
+ #links .ticket{padding:7px 9px;gap:6px;font-size:13px}
+ .entryCopy h3{font-size:40px}
+ .entryCopy{right:57%}
+ .lab #transport #listen{font-size:0;gap:0}
+}
+@media(max-width:650px){
+ #player:is(.challenge,.practice) #transport{gap:4px;min-height:44px;padding:4px 8px}
+ #transport #listen{font-size:11px}
+ .lab #play{grid-row:2;grid-column:1}
+ .lab #back{grid-row:2;grid-column:2}
+ .lab #transport #listen{grid-row:2;grid-column:3;justify-self:end;margin-right:0}
+ #instruction{font-size:12px}
+ #tools .netlist{flex-basis:100%;gap:4px}
+ #tools .netlist button{font-size:11px;padding:4px 6px}
+ .challenge #view text[font-size="17"]{font-size:21px}
+ .challenge #view text[font-size="25"]{font-size:29px}
+ .challenge #view text[font-size="11"],.challenge #view text[font-size="12"]{font-size:14px}
+ #landing{min-height:368px}
+ #liveChecks{display:flex}
+ .surface{min-height:185px}
+ #tools .netlist{display:grid;grid-template-columns:repeat(4, minmax(0,1fr));padding:0 5%}
+ #districtScene{left:-8%;height:56%;width:102%;mask-image:none;transform:none}
+ .entryCopy{inset:48% 7% 5%;align-items:center;text-align:center}
+ .entryCopy h3,html:lang(zh) .entryCopy h3{font-size:32px;margin:7px 0 0}
+ .entryCopy p{font-size:13px;margin:6px 0 14px}
+ .entryCopy button{font-size:13px;padding:9px 12px}
+ #end p{max-width:100%}
+ .bar{min-height:47px}
+ .mentor.captionless{min-height:68px}
+ .captionless #portrait{width:51px}
+ .coursepath{padding:12px}
+ .level{padding:6px 8px}
+ #links .ticket{max-width:265px}
+}
+@media(max-height:540px) and (orientation:landscape){
+ .player:is(:fullscreen,.max){overflow:auto;justify-content:flex-start}
+ .player:is(:fullscreen,.max) .surface{min-height:140px}
+ .player:is(:fullscreen,.max) #landing{min-height:210px}
+ .entryCopy p{margin:1px 0 7px;font-size:12px}
+ .entryCopy h3,html:lang(zh) .entryCopy h3{font-size:25px;margin:6px 0}
+}
+@media(prefers-reduced-motion:reduce){.entryCopy,#links .ticket:after,.cubeIcon svg,.passLabel.approved,#end>*:not(canvas){animation:none}}
