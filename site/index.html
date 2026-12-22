@@ -3,7 +3,7 @@
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Silicon Studio · Pattern Matching 06</title>
 <link rel="icon" href="mark.svg"><link rel="stylesheet" href="studio.css">
-<link rel="stylesheet" href="district.css"><link rel="stylesheet" href="impact.css"><link rel="stylesheet" href="forensic.css"></head>
+<link rel="stylesheet" href="district.css"><link rel="stylesheet" href="impact.css"><link rel="stylesheet" href="profiles.css"><link rel="stylesheet" href="forensic.css"></head>
 <body>
 <header><div class="wrap mast"><a class="brand" href="./index.html"><img src="mark.svg" width="41" alt="">Silicon Studio</a><div class="languages"><button id="en">EN</button><button id="zh">中文</button></div></div></header>
 <main class="wrap">
@@ -16,7 +16,7 @@
 <div id="meter"></div>
 <div id="liveChecks" hidden></div><div id="instruction" hidden></div><div id="compass" hidden></div><div id="tools" hidden></div>
 </div>
-<div class="mentor"><div class="words"><div id="who"></div><div id="cc" dir="auto"></div></div><button id="portrait"><span></span></button></div>
+<div class="mentor"><div class="words"><div id="who"></div><div id="cc" dir="auto"></div></div><button id="portrait" aria-haspopup="dialog" aria-controls="personDialog"><i class="portrait-crop" aria-hidden="true"><span></span></i></button></div>
 <div id="transport"><button id="listen" hidden></button><button id="play"></button><button id="back"></button><time id="clock"></time><div class="scrub"><input id="progress" type="range" min="0" step=".01" value="0"><div id="stops"></div></div><time id="total"></time><button id="mute"></button><button id="rate"></button><button id="captions"></button><button id="voice"></button></div>
 <div id="menu" hidden></div>
 <div id="end" hidden></div>
@@ -24,7 +24,7 @@
 <aside><section class="paper"><nav id="tabs"></nav><div id="sidebar"></div></section><div id="links"></div></aside>
 </div>
 <footer></footer></main>
-<dialog><button id="close"></button><div id="bio"></div></dialog>
+<dialog id="personDialog" aria-labelledby="personName" aria-describedby="personBrief" closedby="any"><button id="close"></button><div id="bio"></div></dialog>
 <audio id="mainAudio" preload="metadata"></audio><audio id="coach" preload="auto"></audio>
-<script src="course.js"></script><script src="icons.js"></script><script src="lab.js"></script><script src="scope.js"></script><script src="plate.js"></script><script src="district.js"></script><script src="impact.js"></script><script src="studio.js"></script>
+<script src="course.js"></script><script src="icons.js"></script><script src="lab.js"></script><script src="scope.js"></script><script src="plate.js"></script><script src="district.js"></script><script src="impact.js"></script><script src="profiles.js"></script><script src="studio.js"></script>
 </body></html>

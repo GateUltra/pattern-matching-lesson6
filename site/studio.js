@@ -94,7 +94,8 @@ function mentor(s,p,words){
  if(s!==actor||p!==pose){
  actor=s;pose=p
  $('#portrait span').style.cssText=photo(s,p)
- by('portrait').title=txt(Lab.names[s]);by('portrait').setAttribute('aria-label',txt(Lab.names[s]))
+ const profileTitle=T('About '+Lab.names[s][0],'查看'+Lab.names[s][1]+'的人物介绍')
+ by('portrait').title=profileTitle;by('portrait').setAttribute('aria-label',profileTitle)
  by('who').innerHTML=I('wave',17)+txt(Lab.names[s])+`<small>${tracks[v].cast[s].slice(3,5)} · ${txt(Lab.roles[s])}</small>`
  }
  if(by('cc').textContent!==words)by('cc').textContent=words
@@ -181,8 +182,82 @@ function paint(force=false){
  let playing=!main.paused||!!callback
  if(by('play').dataset.active!==String(playing)||force){by('play').dataset.active=playing;label('play',I(playing?'pause':'play',18),playing?T('Pause','暂停'):T('Play','播放'))}
 }
+// A profile freezes both the narration and the timed feedback of an exercise.
+let pendingReview=null
+function clearReview(){
+ clearTimeout(pendingReview?.timer)
+ pendingReview=null
+}
+function scheduleReview(finish,delay){
+ clearReview()
+ pendingReview={finish,delay}
+ if(!by('personDialog').open)resumeReview()
+}
+function resumeReview(){
+ if(!pendingReview)return
+ const review=pendingReview
+ review.until=performance.now()+review.delay
+ review.timer=setTimeout(review.finish,review.delay)
+}
+function openMentorProfile(){
+ const d=by('personDialog'),name=Lab.names[actor],profile=mentorProfiles[name?.[0]]
+ if(d.open||!profile)return
+ const sourceLinks=profile.sources.map(source=>`
+  <a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer" hreflang="en">
+   <span>${esc(txt(source.title))}<small>${esc(txt(source.publisher))}</small></span>${I('arr',18)}
+  </a>`).join('')
+ const bio=by('bio')
+ bio.innerHTML=`
+  <div class="profile-heading">
+   <div class="bust" aria-hidden="true"><span style="${photo(actor,0)}"></span></div>
+   <div>
+    <div class="profile-years">${profile.years}</div>
+    <h2 id="personName">${esc(txt(name))}</h2>
+    ${zh?' <div class="profile-latin" lang="en">'+esc(name[0])+'</div>':''}
+    <div class="profile-field">${esc(txt(profile.field))}</div>
+   </div>
+  </div>
+  <div class="profile-copy">
+   <p id="personBrief">${esc(txt(profile.brief))}</p>
+   <details>
+    <summary>
+     <span class="more">${T('Read full profile','展开人物介绍')}</span>
+     <span class="less">${T('Show less','收起人物介绍')}</span>${I('down')}
+    </summary>
+    <section><h3>${T('Life and work','生平与贡献')}</h3><p>${esc(txt(profile.history))}</p></section>
+    <section class="profile-lesson">
+     <h3>${I('lab',16)} ${T('In this lesson','回到本课')} · ${esc(txt(Lab.roles[actor]))}</h3>
+     <p>${esc(txt(profile.lesson))}</p>
+    </section>
+    <section>
+     <h3>${T('Historical sources','历史资料')} <small>${T('Open in a new tab','英文原文 · 在新标签页打开')}</small></h3>
+     <div class="profile-sources">${sourceLinks}</div>
+    </section>
+   </details>
+   <div class="profile-credit">${I('wave',15)} ${T('Synthetic voice','合成配音')} · ${esc(tracks[v].cast[actor])}</div>
+  </div>`
+ const filmPlaying=!main.paused,coachPlaying=!coach.paused&&!coach.ended,tag=token
+ main.pause()
+ coach.pause()
+ if(pendingReview){
+  clearTimeout(pendingReview.timer)
+  pendingReview.delay=Math.max(0,pendingReview.until-performance.now())
+ }
+ d.onclose=()=>{
+  d.onclose=null
+  by('portrait').focus({preventScroll:true})
+  if(tag!==token)return
+  resumeReview()
+  if(coachPlaying&&!coach.ended&&!coach.error)coach.play().catch(e=>{
+   if(tag===token&&e.name!=='AbortError')coach.onerror?.(e)
+  })
+  if(filmPlaying)start()
+ }
+ d.showModal()
+ bio.scrollTop=0
+}
 function stopVoice(){
- token++;clearTimeout(timer);coach.onended=null;coach.onerror=null;coach.pause();callback=null;comment=null;locked=false
+ token++;clearTimeout(timer);clearReview();coach.onended=null;coach.onerror=null;coach.pause();callback=null;comment=null;locked=false
 }
 function say(id,ok=false,intro=false){
  if(!id||!course.replies[id])return
@@ -197,25 +272,25 @@ function say(id,ok=false,intro=false){
  }
  const finish=()=>{
   if(tag!==token)return
-  clearTimeout(timer);coach.onended=coach.onerror=null;callback=null;locked=false
+  if(by('personDialog').open){scheduleReview(finish,0);return}
+  clearReview();coach.onended=coach.onerror=null;callback=null;locked=false
   if(auto){back(true);return}
   if(ok){task.won=true;if(mode==='practice')sidebar();paint(true);return}
   comment=null;paint(true)
  }
  callback=auto?finish:null;paint(true)
- if(muted){timer=setTimeout(finish,ok?1800:3000);return}
+ if(muted){scheduleReview(finish,ok?1800:3000);return}
  const msg=tracks[v].msg[id]
  coach.muted=muted
  coach.src='audio/'+msg+'.mp3';coach.playbackRate=rate;coach.onended=finish
- const fallback=()=>{
-  if(tag!==token)return
-  clearTimeout(timer)
+ const fallback=e=>{
+  if(tag!==token||e?.name==='AbortError')return
   by('listen').classList.add('blocked')
   by('listen').innerHTML=I('sound',16)+T('Play voice','播放讲解')
-  timer=setTimeout(finish,3000)
+  scheduleReview(finish,3000)
  }
  coach.onerror=fallback
- timer=setTimeout(finish,18000/rate)
+ scheduleReview(finish,18000/rate)
  coach.play().catch(fallback)
 }
 function enter(which,i,auto=false,reset=false){
@@ -325,10 +400,7 @@ document.onclick=e=>{
  if(id==='mute'){muted=!muted;main.muted=coach.muted=muted;head();if(!muted&&task)say(comment?.id||taskID(),!!callback||(locked&&mode==='practice'),true)}
  if(id==='try'){if(task)back();else enter('lab',nearestLab(Math.floor(segment(progress)/5)))}
  if(id==='close')$('dialog').close()
- if(id==='portrait'){
- const bio=by('bio');bio.innerHTML=`<div class="bust"><span style="${photo(actor,0)}"></span></div><h2>${txt(Lab.names[actor])}</h2><p>${txt(Lab.bio[actor])}</p><small>${T('Synthetic voice','合成配音')} · ${tracks[v].cast[actor]}</small>`
- const d=$('dialog'),resume=!main.paused;main.pause();d.onclose=()=>{if(resume)start()};d.showModal()
- }
+ if(id==='portrait'){openMentorProfile();return}
  if(!a)return
  if(a.startsWith('choose:')){
   let [,sel,value]=a.split(':')
